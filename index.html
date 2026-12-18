@@ -169,9 +169,22 @@ footer a:hover{color:#ffb877}
 .story-visual{color:#fff}
 .tel .ico{width:17px;height:17px}
 .logo-mark .ico{width:20px;height:20px}
+
+/* ===== demo notice ===== */
+.demo-bar{position:fixed;top:0;left:0;right:0;height:40px;z-index:300;background:#f5b301;color:#231a05;display:flex;align-items:center;justify-content:center;text-align:center;font-size:13px;font-weight:800;padding:0 16px;box-shadow:0 2px 10px rgba(0,0,0,.16)}
+body{padding-top:40px}
+header{top:40px}
+.demo-note{font-size:12.5px;color:#7d5f14;background:#fff8e1;border:1px dashed #e0b34a;border-radius:10px;padding:9px 12px;margin:12px 0 0;text-align:center;font-weight:700}
+fieldset.demo-fieldset{border:0;margin:0;padding:0;min-width:0}
+.demo-fieldset input,.demo-fieldset select,.demo-fieldset textarea{background:#eef2f4!important;color:#8a99a3!important;cursor:not-allowed}
+.demo-short{display:none}
+.demo-cap{display:block;font-size:12px;color:#8a6d1f;font-weight:700;margin:8px auto 0;max-width:520px}
+@media(max-width:620px){.demo-long{display:none}.demo-short{display:inline}.demo-bar{height:48px;font-size:12.5px;line-height:1.3;padding:0 10px}body{padding-top:48px}header{top:48px}}
 </style>
 </head>
 <body>
+<div class="demo-bar"><span class="demo-long">نموذج تجريبي — صفحة توضيحية من محمد معروف، مش موقع شغال</span><span class="demo-short">نموذج تجريبي — مش موقع شغال</span></div>
+
 
 <header>
   <div class="wrap nav">
@@ -185,7 +198,7 @@ footer a:hover{color:#ffb877}
     </nav>
     <div class="nav-actions">
       <button class="lang" id="langBtn">EN</button>
-      <a class="btn btn-line" href="tel:+201000000000" style="padding:10px 18px;font-size:14px"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6.4 3.6h2.9l1.5 3.8-2 1.4c1 2.4 2.9 4.3 5.3 5.3l1.4-2 3.8 1.5v2.9c0 1-.8 1.8-1.8 1.7C10.6 17.6 6.4 13.4 5.7 5.4c-.1-1 .7-1.8 1.7-1.8z"/></svg> <span class="num" style="direction:ltr">010 0000 0000</span></a>
+      <a class="btn btn-line" href="#" onclick="return false" style="padding:10px 18px;font-size:14px"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6.4 3.6h2.9l1.5 3.8-2 1.4c1 2.4 2.9 4.3 5.3 5.3l1.4-2 3.8 1.5v2.9c0 1-.8 1.8-1.8 1.7C10.6 17.6 6.4 13.4 5.7 5.4c-.1-1 .7-1.8 1.7-1.8z"/></svg> <span class="num" style="direction:ltr">01X XXXX XXXX</span></a>
     </div>
   </div>
 </header>
@@ -209,7 +222,7 @@ footer a:hover{color:#ffb877}
     <div class="hero-card">
       <div class="cup"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4.4 8.4h11.8v5.8a5 5 0 0 1-5 5H9.4a5 5 0 0 1-5-5z"/><path d="M16.2 9.6h1.9a2.4 2.4 0 0 1 0 4.8h-1.9"/><path d="M7.4 5.6c0 .9.9 1 .9 1.9M10.8 4.6c0 1 .9 1.1.9 2"/></svg></div>
       <h3 data-en="Today's picks">اختيارات النهاردة</h3>
-      <p class="hint" data-en="Fresh from the bar and the kitchen">طازة من البار والمطبخ</p>
+      <p class="hint" data-en="Sample menu items — this is a design demo">أصناف توضيحية — دي صفحة ديمو للتصميم</p>
       <div class="menu-row"><div><b data-en="Flat white">فلات وايت</b><small data-en="Double shot · house blend">دبل شوت · بليند البيت</small></div><span>65</span></div>
       <div class="menu-row"><div><b data-en="Spanish latte">سبانيش لاتيه</b><small data-en="Condensed milk · iced">حليب مكثف · مثلج</small></div><span>80</span></div>
       <div class="menu-row"><div><b data-en="Warda breakfast">فطار ورد</b><small data-en="Eggs · feta · olives · baladi bread">بيض · جبنة · زيتون · عيش بلدي</small></div><span>145</span></div>
@@ -265,6 +278,7 @@ footer a:hover{color:#ffb877}
     <div class="sec-head">
       <div class="kicker" data-en="REVIEWS">التقييمات</div>
       <h2 data-en="What people say">الناس بتقول إيه</h2>
+      <p class="demo-cap">الأسماء والآراء دي أمثلة توضيحية، مش عملاء حقيقيين.</p>
     </div>
     <div class="quotes">
       <div class="quote"><div class="stars">★★★★★</div><p data-en="Best flat white in Mohandessin, and the staff remember your order.">أحسن فلات وايت في المهندسين، والستاف فاكرة طلبك.</p><div class="who"><i>ي</i><div><b>ياسمين ح.</b><small data-en="Regular">زباين دايمة</small></div></div></div>
@@ -280,11 +294,12 @@ footer a:hover{color:#ffb877}
       <div class="kicker" data-en="RESERVATIONS">الحجز</div>
       <h2 data-en="Reserve a table in one minute">احجز ترابيزتك في دقيقة</h2>
       <p style="color:var(--muted)" data-en="Tell us the day, time and how many, and we confirm on WhatsApp within minutes.">قولنا اليوم والوقت وعدد الأشخاص، ونأكدلك على واتساب في دقايق.</p>
-      <div class="info-box"><h4 data-en="Call or WhatsApp">اتصل أو واتساب</h4><p class="phone">010 0000 0000</p></div>
+      <div class="info-box"><h4 data-en="Call or WhatsApp">اتصل أو واتساب</h4><p class="phone">01X XXXX XXXX</p></div>
       <div class="info-box"><h4 data-en="Address">العنوان</h4><p data-en="27 Batal Ahmed Abdel Aziz St., Mohandessin, Giza — ground floor, corner of Shehab St.">٢٧ شارع بطل أحمد عبد العزيز، المهندسين، الجيزة — الدور الأرضي، ناصية شارع شهاب</p></div>
       <div class="info-box"><h4 data-en="Hours">المواعيد</h4><p data-en="Every day · 8:00 AM – 1:00 AM">كل يوم · ٨:٠٠ ص – ١:٠٠ ص</p></div>
     </div>
-    <form onsubmit="return fakeSubmit(event)">
+    <form class="demo-form" onsubmit="return false">
+      <fieldset class="demo-fieldset" disabled>
       <div class="field"><label data-en="Name">الاسم</label><input required placeholder="مثال: محمد أحمد"></div>
       <div class="row2">
         <div class="field"><label data-en="Mobile / WhatsApp">الموبايل / واتساب</label><input required placeholder="01xxxxxxxxx" inputmode="tel"></div>
@@ -295,8 +310,9 @@ footer a:hover{color:#ffb877}
         <div class="field"><label data-en="Time">الوقت</label><input type="time" value="20:00"></div>
       </div>
       <div class="field"><label data-en="Notes (optional)">ملاحظات (اختياري)</label><textarea rows="3" placeholder="..."></textarea></div>
-      <button class="btn btn-main" type="submit" data-en="Request table">اطلب الترابيزة</button>
-      <p class="fineprint" data-en="We confirm by WhatsApp. No prepayment needed.">بنأكد على واتساب. مفيش دفع مقدم.</p>
+      </fieldset>
+      <button class="btn btn-main" type="button" data-en="Send (demo only)">إرسال (نموذج توضيحي)</button>
+      <p class="demo-note">ده نموذج — مفيش حجز فعلي، والبيانات مش بتتبعت ولا بتتسجل.</p>
     </form>
   </div>
 </section>
@@ -308,14 +324,14 @@ footer a:hover{color:#ffb877}
       <p data-en="Coffee, breakfast and late dinners in Mohandessin, Giza.">قهوة وفطار وعشا متأخر في المهندسين، الجيزة.</p>
     </div>
     <div><h4 data-en="Cafe">الكافيه</h4><a href="#menu" data-en="Menu">المنيو</a><a href="#about" data-en="Our story">حكايتنا</a><a href="#gallery" data-en="Gallery">الصور</a></div>
-    <div><h4 data-en="Contact">تواصل</h4><a href="tel:+201000000000">010 0000 0000</a><a href="https://wa.me/201000000000">WhatsApp</a><a href="#">Instagram</a></div>
+    <div><h4 data-en="Contact">تواصل</h4><a href="#" onclick="return false">01X XXXX XXXX</a><a href="#" onclick="return false">WhatsApp</a><a href="#">Instagram</a></div>
     <div><h4 data-en="Hours">المواعيد</h4><p data-en="Every day · 8 AM – 1 AM">كل يوم · ٨ ص – ١ ص</p></div>
   </div>
 </footer>
 
 <div class="mobile-bar">
-  <a class="btn btn-main" href="https://wa.me/201000000000" data-en=" WhatsApp"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 11.6c0 4.1-3.9 7.4-8.7 7.4-1 0-2-.1-2.9-.4L4.5 20.2l1.3-3.4c-1.2-1.3-1.9-3-1.9-4.9 0-4.1 3.9-7.4 8.7-7.4s8.2 3.3 8.2 7.1z"/></svg> واتساب</a>
-  <a class="btn btn-line" href="tel:+201000000000" data-en=" Call"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6.4 3.6h2.9l1.5 3.8-2 1.4c1 2.4 2.9 4.3 5.3 5.3l1.4-2 3.8 1.5v2.9c0 1-.8 1.8-1.8 1.7C10.6 17.6 6.4 13.4 5.7 5.4c-.1-1 .7-1.8 1.7-1.8z"/></svg> اتصال</a>
+  <a class="btn btn-main" href="#" onclick="return false" data-en=" WhatsApp"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 11.6c0 4.1-3.9 7.4-8.7 7.4-1 0-2-.1-2.9-.4L4.5 20.2l1.3-3.4c-1.2-1.3-1.9-3-1.9-4.9 0-4.1 3.9-7.4 8.7-7.4s8.2 3.3 8.2 7.1z"/></svg> واتساب</a>
+  <a class="btn btn-line" href="#" onclick="return false" data-en=" Call"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6.4 3.6h2.9l1.5 3.8-2 1.4c1 2.4 2.9 4.3 5.3 5.3l1.4-2 3.8 1.5v2.9c0 1-.8 1.8-1.8 1.7C10.6 17.6 6.4 13.4 5.7 5.4c-.1-1 .7-1.8 1.7-1.8z"/></svg> اتصال</a>
 </div>
 <div class="toast" id="toast">تم استلام طلبك، هنأكدلك على واتساب 👌</div>
 
