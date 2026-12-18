@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>كافيه ورد | Warda Cafe & Kitchen</title>
+<style>
+:root{
+  --espresso:#2a1a12; --espresso-2:#3d261a; --terra:#c4633a; --terra-2:#a94f2c;
+  --cream:#fbf5ee; --cream-2:#f3e7d8; --ink:#2b1d16; --muted:#7d6553; --line:#e8d9c7;
+  --radius:20px; --shadow:0 16px 44px rgba(42,26,18,.12); --max:1160px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+html,body{max-width:100%;overflow-x:hidden}
+.hero-grid>*{min-width:0}
+h1{overflow-wrap:anywhere}
+body{margin:0;font-family:"Segoe UI",Tahoma,"Helvetica Neue",Arial,sans-serif;color:var(--ink);background:var(--cream);line-height:1.7;-webkit-font-smoothing:antialiased}
+a{text-decoration:none;color:inherit}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 22px}
+.btn{display:inline-flex;align-items:center;gap:9px;padding:14px 26px;border-radius:999px;font-weight:700;font-size:15px;border:0;cursor:pointer;transition:.2s}
+.btn-main{background:var(--terra);color:#fff;box-shadow:0 12px 26px rgba(196,99,58,.34)}
+.btn-main:hover{background:var(--terra-2);transform:translateY(-1px)}
+.btn-ghost{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.5)}
+.btn-ghost:hover{background:rgba(255,255,255,.24)}
+.btn-line{background:#fff;color:var(--espresso);border:1px solid var(--line)}
+
+header{position:sticky;top:0;z-index:50;background:rgba(251,245,238,.95);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:76px;gap:18px}
+.logo{display:flex;align-items:center;gap:11px;font-weight:800;font-size:20px;color:var(--espresso);letter-spacing:-.2px}
+.logo-mark{width:40px;height:40px;border-radius:50%;background:linear-gradient(140deg,var(--terra),#e08a4f);display:grid;place-items:center;font-size:19px;box-shadow:0 8px 18px rgba(196,99,58,.35)}
+.logo small{display:block;font-size:10.5px;font-weight:700;color:var(--muted);letter-spacing:1.4px}
+.menu{display:flex;align-items:center;gap:26px;font-size:15px;font-weight:600;color:#5c4636}
+.menu a:hover{color:var(--terra)}
+.nav-actions{display:flex;align-items:center;gap:10px}
+.lang{background:#fff;border:1px solid var(--line);color:var(--espresso);width:42px;height:38px;border-radius:10px;font-weight:800;font-size:13px;cursor:pointer}
+
+.hero{position:relative;overflow:hidden;color:#fff;background:
+  radial-gradient(900px 460px at 82% 0%, rgba(224,138,79,.42), transparent 62%),
+  radial-gradient(700px 420px at 0% 100%, rgba(196,99,58,.32), transparent 60%),
+  linear-gradient(155deg,#1d110b 0%,#2a1a12 48%,#3d261a 100%)}
+.hero-grid{position:relative;display:grid;grid-template-columns:1.02fr .98fr;gap:54px;align-items:center;padding:76px 0 86px}
+.pill{display:inline-flex;align-items:center;gap:8px;background:rgba(224,138,79,.18);border:1px solid rgba(224,138,79,.5);color:#ffcfa6;padding:7px 15px;border-radius:999px;font-size:13px;font-weight:700;margin-bottom:20px}
+h1{font-size:54px;line-height:1.15;margin:0 0 18px;letter-spacing:-1.2px;font-weight:800}
+h1 em{font-style:normal;color:#ffb877}
+.hero p.lead{font-size:18px;color:#e3cdbb;margin:0 0 30px;max-width:520px}
+.hero-cta{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:32px}
+.trust{display:flex;gap:26px;flex-wrap:wrap;border-top:1px solid rgba(255,255,255,.16);padding-top:22px}
+.trust div strong{display:block;font-size:21px;color:#fff}
+.trust div span{font-size:13px;color:#bfa692}
+.hero-card{background:linear-gradient(170deg,#fffdfa,#f7ecdf);border-radius:26px;padding:24px;color:var(--ink);box-shadow:0 30px 70px rgba(0,0,0,.45);position:relative}
+.hero-card h3{margin:0 0 4px;font-size:17px;color:var(--espresso)}
+.hero-card p.hint{margin:0 0 16px;font-size:13px;color:var(--muted)}
+.menu-row{display:flex;justify-content:space-between;align-items:center;padding:11px 0;border-bottom:1px dashed var(--line);font-size:14.5px}
+.menu-row:last-of-type{border:0}
+.menu-row b{font-weight:700;color:var(--espresso)}
+.menu-row span{font-weight:800;color:var(--terra)}
+.menu-row small{display:block;font-weight:400;color:var(--muted);font-size:12.5px}
+.hero-card .btn{width:100%;justify-content:center;margin-top:12px}
+.cup{position:absolute;top:-28px;left:-24px;width:76px;height:76px;border-radius:22px;background:linear-gradient(140deg,#e08a4f,#c4633a);display:grid;place-items:center;font-size:34px;box-shadow:0 16px 32px rgba(196,99,58,.45);transform:rotate(-8deg)}
+
+section{padding:80px 0}
+.sec-head{max-width:640px;margin:0 auto 44px;text-align:center}
+.kicker{color:var(--terra);font-weight:800;font-size:13px;letter-spacing:1.8px;text-transform:uppercase;margin-bottom:10px}
+h2{font-size:37px;margin:0 0 12px;color:var(--espresso);letter-spacing:-.8px;font-weight:800;line-height:1.24}
+.sec-head p{margin:0;color:var(--muted);font-size:16px}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:26px;transition:.22s}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.card .icon{width:52px;height:52px;border-radius:16px;background:var(--cream-2);display:grid;place-items:center;font-size:25px;margin-bottom:16px}
+.card h3{margin:0 0 7px;font-size:18px;color:var(--espresso)}
+.card p{margin:0;color:var(--muted);font-size:14.5px}
+.menu-sec{background:var(--cream-2)}
+.dish{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:.22s}
+.dish:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.dish .ph{height:150px;display:grid;place-items:center;font-size:52px;background:linear-gradient(140deg,#f7e6d3,#efd4ba)}
+.dish .body{padding:18px 20px 22px}
+.dish h3{margin:0 0 5px;font-size:17px;color:var(--espresso);display:flex;justify-content:space-between;gap:10px}
+.dish h3 span{color:var(--terra);font-weight:800;white-space:nowrap}
+.dish p{margin:0;color:var(--muted);font-size:13.5px}
+
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.gallery div{height:150px;border-radius:16px;display:grid;place-items:center;font-size:44px;background:linear-gradient(140deg,#f7e6d3,#e8d2b8);border:1px solid var(--line)}
+.gallery div:nth-child(2){background:linear-gradient(140deg,#3d261a,#5b3a26);color:#f7e6d3}
+.gallery div:nth-child(5){background:linear-gradient(140deg,#c4633a,#e08a4f);color:#fff}
+.gallery div:nth-child(7){background:linear-gradient(140deg,#2a1a12,#443025);color:#f7e6d3}
+
+.story{display:grid;grid-template-columns:1fr 1fr;gap:52px;align-items:center}
+.story-visual{border-radius:24px;min-height:380px;background:linear-gradient(150deg,#2a1a12,#5b3a26);display:grid;place-items:center;font-size:120px;box-shadow:var(--shadow)}
+.story-list{display:grid;gap:16px;margin-top:22px}
+.story-item{display:flex;gap:14px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.story-item b{display:block;color:var(--espresso);font-size:15.5px}
+.story-item small{color:var(--muted);font-size:13.5px}
+.dot{flex:0 0 34px;height:34px;border-radius:50%;background:#fdece0;color:var(--terra);display:grid;place-items:center;font-weight:900}
+
+.quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.quote{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:26px}
+.quote .stars{color:#e0a33b;letter-spacing:2px;font-size:14px;margin-bottom:12px}
+.quote p{color:#5c4636;font-size:15px;margin:0 0 18px}
+.quote .who{display:flex;align-items:center;gap:11px}
+.quote .who i{width:38px;height:38px;border-radius:50%;background:var(--cream-2);display:grid;place-items:center;font-style:normal;font-weight:800;color:var(--espresso)}
+.quote .who b{display:block;font-size:14px;color:var(--espresso)}
+.quote .who small{color:var(--muted);font-size:12px}
+
+.book{background:linear-gradient(160deg,#fff8f0,#f3e7d8)}
+.book-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:44px;align-items:start}
+form{background:#fff;border:1px solid var(--line);border-radius:22px;padding:28px;box-shadow:var(--shadow)}
+.field{margin-bottom:15px}
+.field label{display:block;font-size:13px;font-weight:800;color:var(--espresso);margin-bottom:6px}
+.field input,.field select,.field textarea{width:100%;padding:13px 15px;border:1px solid var(--line);border-radius:11px;font-size:15px;font-family:inherit;background:#fffdfa;color:var(--ink)}
+.field input:focus,.field select:focus,.field textarea:focus{outline:2px solid rgba(196,99,58,.3);border-color:var(--terra)}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+form .btn{width:100%;justify-content:center;margin-top:6px}
+.fineprint{font-size:12px;color:var(--muted);text-align:center;margin:12px 0 0}
+.info-box{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px;margin-bottom:16px}
+.info-box h4{margin:0 0 8px;color:var(--espresso);font-size:15px}
+.info-box p{margin:0;color:var(--muted);font-size:14.5px}
+.info-box .phone{font-size:20px;font-weight:800;color:var(--espresso);direction:ltr;display:inline-block}
+
+footer{background:#1b0f0a;color:#b79c88;padding:56px 0 96px}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:34px}
+footer h4{color:#fff;font-size:14px;margin:0 0 14px}
+footer a,footer p{color:#b79c88;font-size:14px;margin:0 0 9px;display:block}
+footer a:hover{color:#ffb877}
+.foot-logo{display:flex;align-items:center;gap:10px;color:#fff;font-weight:800;font-size:18px;margin-bottom:12px}
+
+.mobile-bar{display:none}
+.toast{position:fixed;bottom:26px;left:50%;transform:translate(-50%,120px);background:#2a1a12;color:#fff;padding:14px 22px;border-radius:12px;font-size:14px;font-weight:700;box-shadow:0 20px 40px rgba(0,0,0,.3);transition:.35s;z-index:99}
+.toast.on{transform:translate(-50%,0)}
+
+@media(max-width:980px){
+  .hero-grid{grid-template-columns:minmax(0,1fr);gap:36px;padding:54px 0 66px}
+  h1{font-size:40px}
+  .story,.book-grid{grid-template-columns:1fr;gap:30px}
+  .grid-3,.grid-4,.quotes,.gallery{grid-template-columns:1fr 1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .menu{display:none}
+}
+@media(max-width:620px){
+  section{padding:56px 0}
+  h1{font-size:32px;letter-spacing:-.5px}
+  h2{font-size:26px}
+  .hero p.lead{font-size:16px}
+  .grid-3,.grid-4,.quotes{grid-template-columns:1fr}
+  .gallery{grid-template-columns:1fr 1fr}
+  .gallery div{height:120px;font-size:34px}
+  .row2{grid-template-columns:1fr}
+  .nav{height:64px}
+  .hero-card{padding:20px}
+  .story-visual{min-height:260px;font-size:84px}
+  footer{padding-bottom:104px}
+  .mobile-bar{display:flex;position:fixed;bottom:0;left:0;right:0;z-index:80;background:#fff;border-top:1px solid var(--line);padding:10px 14px;gap:10px;box-shadow:0 -8px 24px rgba(42,26,18,.14)}
+  .mobile-bar .btn{flex:1;justify-content:center;padding:13px 10px;font-size:14px}
+  h1{font-size:28px}
+  .cup{display:none}
+  .hero-grid{gap:26px}
+}
+
+.ico{width:1em;height:1em;display:inline-block;vertical-align:-.12em}
+.icon .ico{width:26px;height:26px}
+.why-visual .big{color:#fff}
+.story-visual{color:#fff}
+.tel .ico{width:17px;height:17px}
+.logo-mark .ico{width:20px;height:20px}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <div class="logo"><div class="logo-mark"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4.4 8.4h11.8v5.8a5 5 0 0 1-5 5H9.4a5 5 0 0 1-5-5z"/><path d="M16.2 9.6h1.9a2.4 2.4 0 0 1 0 4.8h-1.9"/><path d="M7.4 5.6c0 .9.9 1 .9 1.9M10.8 4.6c0 1 .9 1.1.9 2"/></svg></div><div>كافيه ورد<small>WARDA · CAFE & KITCHEN</small></div></div>
+    <nav class="menu">
+      <a href="#menu" data-en="Menu">المنيو</a>
+      <a href="#about" data-en="Our story">حكايتنا</a>
+      <a href="#gallery" data-en="Gallery">الصور</a>
+      <a href="#reviews" data-en="Reviews">التقييمات</a>
+      <a href="#book" data-en="Book a table">احجز ترابيزة</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="lang" id="langBtn">EN</button>
+      <a class="btn btn-line" href="tel:+201000000000" style="padding:10px 18px;font-size:14px"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6.4 3.6h2.9l1.5 3.8-2 1.4c1 2.4 2.9 4.3 5.3 5.3l1.4-2 3.8 1.5v2.9c0 1-.8 1.8-1.8 1.7C10.6 17.6 6.4 13.4 5.7 5.4c-.1-1 .7-1.8 1.7-1.8z"/></svg> <span class="num" style="direction:ltr">010 0000 0000</span></a>
+    </div>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="pill" data-en="● Open daily 8 AM – 1 AM">● مفتوح يوميًا ٨ ص – ١ ص</span>
+      <h1 data-en="Good coffee. Slow mornings. Real food.">قهوة مظبوطة، <em>وصحبة تستاهل</em></h1>
+      <p class="lead" data-en="A neighborhood cafe in Mohandessin: specialty coffee roasted weekly, an all-day breakfast, and a kitchen that closes late. Free Wi-Fi and a quiet corner for work.">كافيه في قلب المهندسين: قهوة سبيشالتي بتتحمص أسبوعيًا، فطار طول اليوم، ومطبخ مفتوح لآخر الليل. واي فاي مجاني وركن هادي للشغل.</p>
+      <div class="hero-cta">
+        <a class="btn btn-main" href="#book" data-en="🍽️ Book a table">🍽️ احجز ترابيزة</a>
+        <a class="btn btn-ghost" href="#menu" data-en="See the menu">شوف المنيو</a>
+      </div>
+      <div class="trust">
+        <div><strong>4.8★</strong><span data-en="1,200+ reviews">أكثر من ١٢٠٠ تقييم</span></div>
+        <div><strong>8 ص – 1 ص</strong><span data-en="every day">كل يوم</span></div>
+        <div><strong>+40</strong><span data-en="items on the menu">صنف في المنيو</span></div>
+      </div>
+    </div>
+    <div class="hero-card">
+      <div class="cup"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4.4 8.4h11.8v5.8a5 5 0 0 1-5 5H9.4a5 5 0 0 1-5-5z"/><path d="M16.2 9.6h1.9a2.4 2.4 0 0 1 0 4.8h-1.9"/><path d="M7.4 5.6c0 .9.9 1 .9 1.9M10.8 4.6c0 1 .9 1.1.9 2"/></svg></div>
+      <h3 data-en="Today's picks">اختيارات النهاردة</h3>
+      <p class="hint" data-en="Fresh from the bar and the kitchen">طازة من البار والمطبخ</p>
+      <div class="menu-row"><div><b data-en="Flat white">فلات وايت</b><small data-en="Double shot · house blend">دبل شوت · بليند البيت</small></div><span>65</span></div>
+      <div class="menu-row"><div><b data-en="Spanish latte">سبانيش لاتيه</b><small data-en="Condensed milk · iced">حليب مكثف · مثلج</small></div><span>80</span></div>
+      <div class="menu-row"><div><b data-en="Warda breakfast">فطار ورد</b><small data-en="Eggs · feta · olives · baladi bread">بيض · جبنة · زيتون · عيش بلدي</small></div><span>145</span></div>
+      <a class="btn btn-main" href="#menu" data-en="Full menu">المنيو كامل</a>
+    </div>
+  </div>
+</div>
+
+<section id="menu" class="menu-sec">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker" data-en="THE MENU">المنيو</div>
+      <h2 data-en="Made in-house, priced fairly">كله بيتعمل عندنا، وبسعر معقول</h2>
+      <p data-en="Coffee, breakfast, sandwiches and desserts. Prices in EGP.">قهوة، فطار، ساندويتشات وحلويات. الأسعار بالجنيه.</p>
+    </div>
+    <div class="grid-4">
+      <div class="dish"><div class="ph"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4.4 8.4h11.8v5.8a5 5 0 0 1-5 5H9.4a5 5 0 0 1-5-5z"/><path d="M16.2 9.6h1.9a2.4 2.4 0 0 1 0 4.8h-1.9"/><path d="M7.4 5.6c0 .9.9 1 .9 1.9M10.8 4.6c0 1 .9 1.1.9 2"/></svg></div><div class="body"><h3><span data-en="Coffee">قهوة</span><span>45–90</span></h3><p data-en="Espresso, flat white, V60, Spanish latte, Turkish.">إسبريسو، فلات وايت، V60، سبانيش، تركي.</p></div></div>
+      <div class="dish"><div class="ph"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="13" r="6.2"/><circle cx="11" cy="13" r="2.6"/><path d="M17 11.4l3.4-2.6"/></svg></div><div class="body"><h3><span data-en="Breakfast">فطار</span><span>95–165</span></h3><p data-en="Shakshuka, eggs benedict, Warda breakfast, pancakes.">شكشوكة، إج بنيدكت، فطار ورد، بان كيك.</p></div></div>
+      <div class="dish"><div class="ph"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9.6l8-4.2 8 4.2-8 4.2z"/><path d="M4 13.4h16l-8 5.2z"/></svg></div><div class="body"><h3><span data-en="Sandwiches">ساندويتشات</span><span>110–180</span></h3><p data-en="Chicken pesto, roast beef, halloumi, tuna melt.">تشيكن بيستو، روست بيف، حلومي، تونة ميلت.</p></div></div>
+      <div class="dish"><div class="ph"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4.4 19.6h15.2v-5.4H4.4z"/><path d="M4.4 14.2c1.9-1.9 3.8-1.9 5.7 0s3.8 1.9 5.7 0 3.8-1.9 3.8 0"/><path d="M12 8.4v2.2"/></svg></div><div class="body"><h3><span data-en="Desserts">حلويات</span><span>70–120</span></h3><p data-en="Basbousa cheesecake, brownie, carrot cake, om ali.">تشيز كيك بسبوسة، براوني، كيك جزر، أم علي.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap story">
+    <div>
+      <div class="kicker" data-en="OUR STORY">حكايتنا</div>
+      <h2 data-en="A small cafe with a big kitchen">كافيه صغير بمطبخ كبير</h2>
+      <p style="color:var(--muted);margin:0" data-en="We opened in 2019 with one espresso machine and six tables. Today the same team runs the bar and the kitchen, and the bread is baked here every morning.">فتحنا ٢٠١٩ بماكينة إسبريسو واحدة و٦ ترابيزات. النهاردة نفس الفريق شغال على البار والمطبخ، والعيش بيتخبز عندنا كل صباح.</p>
+      <div class="story-list">
+        <div class="story-item"><div class="dot">1</div><div><b data-en="Beans roasted weekly">بن بيتحمص أسبوعيًا</b><small data-en="From a small roastery in Cairo, ground to order.">من محمصة صغيرة في القاهرة، وبيتطحن عند الطلب.</small></div></div>
+        <div class="story-item"><div class="dot">2</div><div><b data-en="Kitchen open till 1 AM">المطبخ لآخر الليل</b><small data-en="Late dinners and desserts after midnight.">عشا متأخر وحلويات بعد نص الليل.</small></div></div>
+        <div class="story-item"><div class="dot">3</div><div><b data-en="Work-friendly">مناسب للشغل</b><small data-en="Sockets at every table, fast Wi-Fi, quiet hours 10–2.">فيش في كل ترابيزة، واي فاي سريع، وساعات هادية ١٠–٢.</small></div></div>
+      </div>
+    </div>
+    <div class="story-visual"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4.4 8.4h11.8v5.8a5 5 0 0 1-5 5H9.4a5 5 0 0 1-5-5z"/><path d="M16.2 9.6h1.9a2.4 2.4 0 0 1 0 4.8h-1.9"/><path d="M7.4 5.6c0 .9.9 1 .9 1.9M10.8 4.6c0 1 .9 1.1.9 2"/></svg></div>
+  </div>
+</section>
+
+<section id="gallery" style="background:var(--cream-2)">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker" data-en="THE PLACE">المكان</div>
+      <h2 data-en="Come see it">تعالى شوفه</h2>
+    </div>
+    <div class="gallery"><div><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.6c0-5.8 2.9-9.2 8-10.2-.9 5.9-3.9 9.2-8 10.2z"/><path d="M12 20.6C8.4 19.6 5.6 16.7 4.5 11.1c5 1 7.5 4.1 7.5 9.5z"/></svg></div><div><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4.4 19.6h15.2v-5.4H4.4z"/><path d="M4.4 14.2c1.9-1.9 3.8-1.9 5.7 0s3.8 1.9 5.7 0 3.8-1.9 3.8 0"/><path d="M12 8.4v2.2"/></svg></div><div><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4.4 8.4h11.8v5.8a5 5 0 0 1-5 5H9.4a5 5 0 0 1-5-5z"/><path d="M16.2 9.6h1.9a2.4 2.4 0 0 1 0 4.8h-1.9"/><path d="M7.4 5.6c0 .9.9 1 .9 1.9M10.8 4.6c0 1 .9 1.1.9 2"/></svg></div><div><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9.6l8-4.2 8 4.2-8 4.2z"/><path d="M4 13.4h16l-8 5.2z"/></svg></div><div><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.6c0-5.8 2.9-9.2 8-10.2-.9 5.9-3.9 9.2-8 10.2z"/><path d="M12 20.6C8.4 19.6 5.6 16.7 4.5 11.1c5 1 7.5 4.1 7.5 9.5z"/></svg></div><div><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="13" r="6.2"/><circle cx="11" cy="13" r="2.6"/><path d="M17 11.4l3.4-2.6"/></svg></div><div><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4.4 8.4h11.8v5.8a5 5 0 0 1-5 5H9.4a5 5 0 0 1-5-5z"/><path d="M16.2 9.6h1.9a2.4 2.4 0 0 1 0 4.8h-1.9"/><path d="M7.4 5.6c0 .9.9 1 .9 1.9M10.8 4.6c0 1 .9 1.1.9 2"/></svg></div><div><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4.4 19.6h15.2v-5.4H4.4z"/><path d="M4.4 14.2c1.9-1.9 3.8-1.9 5.7 0s3.8 1.9 5.7 0 3.8-1.9 3.8 0"/><path d="M12 8.4v2.2"/></svg></div></div>
+  </div>
+</section>
+
+<section id="reviews">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker" data-en="REVIEWS">التقييمات</div>
+      <h2 data-en="What people say">الناس بتقول إيه</h2>
+    </div>
+    <div class="quotes">
+      <div class="quote"><div class="stars">★★★★★</div><p data-en="Best flat white in Mohandessin, and the staff remember your order.">أحسن فلات وايت في المهندسين، والستاف فاكرة طلبك.</p><div class="who"><i>ي</i><div><b>ياسمين ح.</b><small data-en="Regular">زباين دايمة</small></div></div></div>
+      <div class="quote"><div class="stars">★★★★★</div><p data-en="I work from here twice a week. Quiet, good Wi-Fi, and the breakfast is a full meal.">بشتغل من هنا مرتين في الأسبوع. هادي، واي فاي كويس، والفطار وجبة كاملة.</p><div class="who"><i>ع</i><div><b>عمر س.</b><small data-en="Freelancer">فريلانسر</small></div></div></div>
+      <div class="quote"><div class="stars">★★★★★</div><p data-en="Booked a table for 8 people on a Friday and they had it ready.">حجزت لـ٨ أشخاص يوم جمعة والترابيزة كانت جاهزة.</p><div class="who"><i>ن</i><div><b>نيرة ع.</b><small data-en="Group booking">حجز مجموعة</small></div></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="book" class="book">
+  <div class="wrap book-grid">
+    <div>
+      <div class="kicker" data-en="RESERVATIONS">الحجز</div>
+      <h2 data-en="Reserve a table in one minute">احجز ترابيزتك في دقيقة</h2>
+      <p style="color:var(--muted)" data-en="Tell us the day, time and how many, and we confirm on WhatsApp within minutes.">قولنا اليوم والوقت وعدد الأشخاص، ونأكدلك على واتساب في دقايق.</p>
+      <div class="info-box"><h4 data-en="Call or WhatsApp">اتصل أو واتساب</h4><p class="phone">010 0000 0000</p></div>
+      <div class="info-box"><h4 data-en="Address">العنوان</h4><p data-en="27 Batal Ahmed Abdel Aziz St., Mohandessin, Giza — ground floor, corner of Shehab St.">٢٧ شارع بطل أحمد عبد العزيز، المهندسين، الجيزة — الدور الأرضي، ناصية شارع شهاب</p></div>
+      <div class="info-box"><h4 data-en="Hours">المواعيد</h4><p data-en="Every day · 8:00 AM – 1:00 AM">كل يوم · ٨:٠٠ ص – ١:٠٠ ص</p></div>
+    </div>
+    <form onsubmit="return fakeSubmit(event)">
+      <div class="field"><label data-en="Name">الاسم</label><input required placeholder="مثال: محمد أحمد"></div>
+      <div class="row2">
+        <div class="field"><label data-en="Mobile / WhatsApp">الموبايل / واتساب</label><input required placeholder="01xxxxxxxxx" inputmode="tel"></div>
+        <div class="field"><label data-en="Guests">عدد الأشخاص</label><input type="number" min="1" max="30" value="2"></div>
+      </div>
+      <div class="row2">
+        <div class="field"><label data-en="Date">التاريخ</label><input type="date"></div>
+        <div class="field"><label data-en="Time">الوقت</label><input type="time" value="20:00"></div>
+      </div>
+      <div class="field"><label data-en="Notes (optional)">ملاحظات (اختياري)</label><textarea rows="3" placeholder="..."></textarea></div>
+      <button class="btn btn-main" type="submit" data-en="Request table">اطلب الترابيزة</button>
+      <p class="fineprint" data-en="We confirm by WhatsApp. No prepayment needed.">بنأكد على واتساب. مفيش دفع مقدم.</p>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot-grid">
+    <div>
+      <div class="foot-logo"><span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4.4 8.4h11.8v5.8a5 5 0 0 1-5 5H9.4a5 5 0 0 1-5-5z"/><path d="M16.2 9.6h1.9a2.4 2.4 0 0 1 0 4.8h-1.9"/><path d="M7.4 5.6c0 .9.9 1 .9 1.9M10.8 4.6c0 1 .9 1.1.9 2"/></svg></span> كافيه ورد</div>
+      <p data-en="Coffee, breakfast and late dinners in Mohandessin, Giza.">قهوة وفطار وعشا متأخر في المهندسين، الجيزة.</p>
+    </div>
+    <div><h4 data-en="Cafe">الكافيه</h4><a href="#menu" data-en="Menu">المنيو</a><a href="#about" data-en="Our story">حكايتنا</a><a href="#gallery" data-en="Gallery">الصور</a></div>
+    <div><h4 data-en="Contact">تواصل</h4><a href="tel:+201000000000">010 0000 0000</a><a href="https://wa.me/201000000000">WhatsApp</a><a href="#">Instagram</a></div>
+    <div><h4 data-en="Hours">المواعيد</h4><p data-en="Every day · 8 AM – 1 AM">كل يوم · ٨ ص – ١ ص</p></div>
+  </div>
+</footer>
+
+<div class="mobile-bar">
+  <a class="btn btn-main" href="https://wa.me/201000000000" data-en=" WhatsApp"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 11.6c0 4.1-3.9 7.4-8.7 7.4-1 0-2-.1-2.9-.4L4.5 20.2l1.3-3.4c-1.2-1.3-1.9-3-1.9-4.9 0-4.1 3.9-7.4 8.7-7.4s8.2 3.3 8.2 7.1z"/></svg> واتساب</a>
+  <a class="btn btn-line" href="tel:+201000000000" data-en=" Call"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6.4 3.6h2.9l1.5 3.8-2 1.4c1 2.4 2.9 4.3 5.3 5.3l1.4-2 3.8 1.5v2.9c0 1-.8 1.8-1.8 1.7C10.6 17.6 6.4 13.4 5.7 5.4c-.1-1 .7-1.8 1.7-1.8z"/></svg> اتصال</a>
+</div>
+<div class="toast" id="toast">تم استلام طلبك، هنأكدلك على واتساب 👌</div>
+
+<script>
+let lang = 'ar';
+const els = [...document.querySelectorAll('[data-en]')];
+els.forEach(e => { const m = e.innerHTML.match(/^(<svg[\s\S]*?<\/svg>)/); e.dataset.arHtml = e.innerHTML; e.dataset.icon = m ? m[1] : ''; });
+document.getElementById('langBtn').addEventListener('click', () => {
+  lang = lang === 'ar' ? 'en' : 'ar';
+  document.documentElement.lang = lang;
+  document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
+  els.forEach(e => { e.innerHTML = lang === 'ar' ? e.dataset.arHtml : (e.dataset.icon ? e.dataset.icon + ' ' : '') + e.dataset.en; });
+  document.getElementById('langBtn').textContent = lang === 'ar' ? 'EN' : 'ع';
+});
+function fakeSubmit(e) {
+  e.preventDefault();
+  const t = document.getElementById('toast');
+  t.textContent = lang === 'ar' ? 'تم استلام طلبك، هنأكدلك على واتساب 👌' : 'Request received. We will confirm on WhatsApp 👌';
+  t.classList.add('on');
+  setTimeout(() => t.classList.remove('on'), 3200);
+  return false;
+}
+</script>
+</body>
+</html>
